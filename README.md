@@ -1,3 +1,3 @@
 # Hello World!
 Primeiro repositório versionado
-Reositório criado em curso
+Repositório criado em curso do Guanabara
